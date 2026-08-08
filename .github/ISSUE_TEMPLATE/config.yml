@@ -1,0 +1,13 @@
+# Organization-wide default. Repositories with their own
+# .github/ISSUE_TEMPLATE/config.yml override this entirely.
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/osu-forge/.github/security/policy
+    about: Report privately via GitHub Security Advisories, not as a public issue.
+  - name: Question, idea, or extension development
+    url: https://github.com/osu-forge/osu-forge/discussions
+    about: Discussions is the right place for anything that is not a defect report.
+  - name: Antivirus flagged a release
+    url: https://github.com/osu-forge/osu-forge/issues/new?template=av_false_positive.yml
+    about: Expected for memory-reading tools. Verify the checksum first, then use this template.

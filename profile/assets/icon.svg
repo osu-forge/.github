@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="osu! Forge">
+  <title>osu! Forge</title>
+
+  <!-- Rounded-square plate so the mark reads on any background, including the
+       GitHub org avatar slot which sits on both light and dark chrome. -->
+  <rect width="512" height="512" rx="112" fill="#FDF6F9"/>
+
+  <!-- Anvil. The punched oval is a second subpath under fill-rule="evenodd", so
+       it is a real hole rather than a background-coloured patch — that stays
+       correct if the plate colour ever changes. -->
+  <path fill-rule="evenodd" fill="#DB3B8A" d="
+    M 145 210
+    L 340 210
+    C 400 213 442 234 470 262
+    C 432 288 388 302 342 302
+    L 320 318
+    L 300 336
+    L 300 386
+    L 350 394
+    L 366 422
+    L 144 422
+    L 160 394
+    L 210 386
+    L 210 336
+    L 190 318
+    L 168 304
+    L 145 298
+    Z
+    M 279 256
+    A 27 38 0 1 1 225 256
+    A 27 38 0 1 1 279 256
+    Z"/>
+
+  <!-- Impact shard off the horn -->
+  <path fill="#DB3B8A" d="M 400 202 L 434 174 L 416 208 Z"/>
+
+  <!-- Hammer head: a block mounted crosswise to the handle. Its striking face is
+       the lower-right edge, sitting just clear of the horn so the spark reads as
+       the point of contact rather than the hammer being buried in the anvil. -->
+  <path fill="#3A3A3F" d="M 270 34 L 375 156 L 325 199 L 220 77 Z"/>
+
+  <!-- Handle, perpendicular to the head and running down-left across the anvil:
+       solid shaft where it enters the head, outlined grip beyond it. -->
+  <g transform="rotate(-41 297 116)">
+    <rect x="222" y="101" width="80" height="30" rx="15" fill="#3A3A3F"/>
+    <rect x="75" y="101" width="158" height="30" rx="15" fill="none" stroke="#3A3A3F" stroke-width="12"/>
+  </g>
+
+  <!-- Spark bridging the striking face and the horn -->
+  <g stroke="#3A3A3F" stroke-width="9" stroke-linecap="round">
+    <path d="M 371 189 L 396 174"/>
+    <path d="M 378 208 L 406 208"/>
+    <path d="M 349 178 L 353 152"/>
+  </g>
+  <circle cx="353" cy="200" r="11" fill="#3A3A3F"/>
+</svg>

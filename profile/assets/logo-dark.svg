@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 730" width="900" height="730" role="img" aria-label="osu! Forge — Open-Source Enhancements for osu!">
+  <title>osu! Forge</title>
+
+  <!-- Dark-theme variant. Identical geometry to logo-light.svg; only the
+       near-black elements are lifted to a light neutral so the hammer does not
+       disappear against a dark background. The pink is unchanged — it has enough
+       contrast either way. -->
+  <g transform="translate(157 20)">
+    <path fill-rule="evenodd" fill="#DB3B8A" d="
+      M 145 210
+      L 340 210
+      C 400 213 442 234 470 262
+      C 432 288 388 302 342 302
+      L 320 318
+      L 300 336
+      L 300 386
+      L 350 394
+      L 366 422
+      L 144 422
+      L 160 394
+      L 210 386
+      L 210 336
+      L 190 318
+      L 168 304
+      L 145 298
+      Z
+      M 279 256
+      A 27 38 0 1 1 225 256
+      A 27 38 0 1 1 279 256
+      Z"/>
+
+    <path fill="#DB3B8A" d="M 400 202 L 434 174 L 416 208 Z"/>
+
+    <path fill="#E8E8EC" d="M 270 34 L 375 156 L 325 199 L 220 77 Z"/>
+
+    <g transform="rotate(-41 297 116)">
+      <rect x="222" y="101" width="80" height="30" rx="15" fill="#E8E8EC"/>
+      <rect x="75" y="101" width="158" height="30" rx="15" fill="none" stroke="#E8E8EC" stroke-width="12"/>
+    </g>
+
+    <g stroke="#E8E8EC" stroke-width="9" stroke-linecap="round">
+      <path d="M 371 189 L 396 174"/>
+      <path d="M 378 208 L 406 208"/>
+      <path d="M 349 178 L 353 152"/>
+    </g>
+    <circle cx="353" cy="200" r="11" fill="#E8E8EC"/>
+  </g>
+
+  <text x="450" y="590" text-anchor="middle"
+        font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+        font-size="104" font-weight="800" letter-spacing="-1">
+    <tspan fill="#F0559F">osu!</tspan><tspan fill="#E8E8EC"> Forge</tspan>
+  </text>
+
+  <text x="450" y="650" text-anchor="middle"
+        font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+        font-size="30" font-weight="500" fill="#9A9AA5">
+    Open-Source Enhancements for osu!
+  </text>
+</svg>
